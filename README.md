@@ -30,6 +30,7 @@ Contributions welcome. Please keep entries factual and free of marketing languag
 - [Mnemoverse](https://mnemoverse.com) - Managed memory engine for AI agents over MCP, with shared rooms, an MIT local stdio MCP server using an API key, and a remote MCP endpoint with OAuth; rating a recalled memory as helpful or misleading re-ranks what comes back next.
 - [Nessie](https://nessielabs.com) - Proprietary hosted context layer that syncs conversations from ChatGPT, Claude, Claude Code, Codex, Cursor and other AI tools into one searchable record per user and team, available to agents through a remote MCP endpoint (OAuth) and a CLI, with sharing of sessions and contexts between teammates.
 - [past.dev](https://past.dev) - Hosted memory API over REST and remote MCP (OAuth) that retains per-data-point timestamps and source IDs, returns ranked evidence with dated source excerpts and an optional query-time cutoff, and scopes reads by audience and reader identity.
+- [SAWM & Basira](https://basira.sawm.io) - Hosted long-term memory API for AI agents that stores dated messages per entity and recalls evidence with its dates, accessed with an API key.
 - [Supermemory](https://github.com/supermemoryai/supermemory) - Memory and context API for AI apps and agents, with fact extraction, user profiles, connectors, and hybrid vector-plus-keyword retrieval.
 - [Zep](https://www.getzep.com/) - Managed memory service built on a temporal knowledge graph (open-source Graphiti engine), offered as cloud, BYOK, and BYOC deployments.
 
