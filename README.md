@@ -140,6 +140,7 @@ Memory servers exposed through the Model Context Protocol. Client support depend
 
 Common suites used to evaluate agent memory.
 
+- [Adaptive Agent Memory Research](https://github.com/krapcys1-maker/adaptive-agent-memory-research) - Apache-2.0 open lab that tests experience memory for LLM agents in ALFWorld and TextCraft against no memory and a token-matched placebo, with preregistered plans, per-episode result packages that recompute on a CPU, and a local-model runner for volunteer replications.
 - [agent-memory-bench](https://github.com/GiulioDER/agent-memory-bench) - Apache-2.0 execution-graded benchmark for coding-agent memory, with a retrieval-only official run and separate optional lifecycle probes.
 - [AI Memory Date Test](https://github.com/terracore-kr/ai-memory-date-test) - MIT-licensed, preregistered 360-question test over 15 synthetic users' dated sessions covering corrected facts, dates said, event order, days between, counting and unanswerable questions, written by the Belcore team, whose API is among the systems tested.
 - [BEAM](https://arxiv.org/abs/2510.27246) - Long-term memory benchmark: multi-turn conversations up to 10M tokens, 2,000 questions across ten memory abilities (ICLR 2026).
