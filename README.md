@@ -158,6 +158,7 @@ Common suites used to evaluate agent memory.
 - [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) - MIT local teaching range for memory-poisoning, origin-aware recall and repair regression tests across reference, ChromaDB and sqlite-vec backends; synthetic targets and a scripted agent, not measured LLM safety.
 - [MemoryAgentBench](https://arxiv.org/abs/2507.05257) - Benchmark that converts existing and newly constructed long-context datasets into incremental multi-turn interactions to test memory agents on accurate retrieval, test-time learning, long-range understanding, and selective forgetting (ICLR 2026).
 - [Open Agent Memory Benchmark](https://github.com/rocke2020/open-agent-memory-benchmark) - Apache-2.0 benchmark comparing self-hosted agent-memory systems through native APIs across answer accuracy, answer-visible context, indexing, and latency, with public question-level results and frozen evaluation plans.
+- [Workgrade Customer Note Reranking](https://workgrade.org/datasets/note-reranking/) - Tests whether a retriever can find both current and earlier instructions in the same four notes for each of 90 synthetic accounts (CC BY 4.0 data, MIT scorer).
 
 ## Papers
 
