@@ -60,6 +60,7 @@ Contributions welcome. Please keep entries factual and free of marketing languag
 - [Mem++](https://github.com/AIDAChip-Inc/mem-plus-plus) - Apache-2.0 organizational memory engine for LLM agents that supports verbatim ingestion without LLM extraction and retrieves dated evidence using PostgreSQL full-text search, pgvector embeddings, and tags.
 - [Memary](https://github.com/kingjulio8238/Memary) - Long-term memory framework for autonomous agents that builds a Neo4j/FalkorDB knowledge graph and tracks entities by breadth and recency.
 - [MemEngine](https://github.com/nuster1128/MemEngine) - Library unifying many published LLM-agent memory models under a common, modular, pluggable interface (RUC and Huawei Noah's Ark).
+- [MemHelix](https://github.com/nazeeh111/MemHelix) - MIT inspectable local memory service that migrates evidence across learned revisions while preserving user corrections and deletions.
 - [Memobase](https://github.com/memodb-io/memobase) - User-profile-based long-term memory backend for LLM applications; maintains structured, evolving user profiles and event timelines across sessions.
 - [Memori](https://github.com/MemoriLabs/Memori) - Apache-2.0 agent-memory engine that stores memory in standard SQL databases (SQLite, PostgreSQL, MySQL), with an optional managed cloud.
 - [MemoryOS](https://github.com/BAI-LAB/MemoryOS) - OS-inspired hierarchical memory framework with short-, mid-, and long-term storage plus updating, retrieval, and generation modules.
