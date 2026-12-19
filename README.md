@@ -18,6 +18,7 @@ Contributions welcome. Please keep entries factual and free of marketing languag
 
 ## Managed memory APIs and services
 
+- [60db Smriti](https://60db.ai/memory) - Proprietary hosted memory API for voice and chat agents with hybrid vector and full-text search, document extraction with OCR, collections, and LLM-ready context assembly, over a REST API with an API key.
 - [Axonio](https://axonio.xyz/) - Apache-2.0-licensed memory engine for AI agents with vector and graph retrieval and Git-style memory branching, self-hosted or as a hosted service with an MCP gateway.
 - [Belcore](https://belcore.xyz) - Hosted memory and context API for LLM applications that retains conversation context across calls to reduce repeated input tokens, accessed with an API key.
 - [Decispher Memory](https://decispher.com/memory) - Hosted memory service that supplies coding agents with relevant personal preferences, project facts, and company rules across sessions.
