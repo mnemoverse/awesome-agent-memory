@@ -69,6 +69,7 @@ Contributions welcome. Please keep entries factual and free of marketing languag
 - [MemHelix](https://github.com/nazeeh111/MemHelix) - MIT inspectable local memory service that migrates evidence across learned revisions while preserving user corrections and deletions.
 - [MemKernel](https://github.com/flufy3d/MemKernel) - MIT-licensed fixed-byte (128 KB default) memory kernel for LLM agents with a native C++ core, C11 ABI, and llama.cpp embed/rerank.
 - [Memobase](https://github.com/memodb-io/memobase) - User-profile-based long-term memory backend for LLM applications; maintains structured, evolving user profiles and event timelines across sessions.
+- [Memongo](https://github.com/romiluz13/Memongo) - Apache-2.0 long-term memory for agents on MongoDB that keeps every conversation turn and builds a dated, sourced context within a token budget.
 - [Memori](https://github.com/MemoriLabs/Memori) - Apache-2.0 agent-memory engine that stores memory in standard SQL databases (SQLite, PostgreSQL, MySQL), with an optional managed cloud.
 - [MemoryOS](https://github.com/BAI-LAB/MemoryOS) - OS-inspired hierarchical memory framework with short-, mid-, and long-term storage plus updating, retrieval, and generation modules.
 - [MemOS](https://github.com/MemTensor/MemOS) - Memory operating system for LLMs; a unified API to add, retrieve, and manage graph-structured, multi-modal long-term memory.
