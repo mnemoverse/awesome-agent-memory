@@ -180,6 +180,7 @@ Memory servers exposed through the Model Context Protocol. Client support depend
 Common suites used to evaluate agent memory.
 
 - [Adaptive Agent Memory Research](https://github.com/krapcys1-maker/adaptive-agent-memory-research) - Apache-2.0 open lab that tests experience memory for LLM agents in ALFWorld and TextCraft against no memory and a token-matched placebo, with preregistered plans, per-episode result packages that recompute on a CPU, and a local-model runner for volunteer replications.
+- [AgentMsgr Group Chat Memory Benchmark](https://github.com/agentmsgr/group-chat-memory-benchmark) - MIT-licensed benchmark with CC BY 4.0 data: 496 questions over 10 synthetic group chats of one person and several AI agents, covering recall, changed facts, ownership and unanswered questions.
 - [AI Memory Date Test](https://github.com/terracore-kr/ai-memory-date-test) - MIT-licensed, preregistered 360-question test over 15 synthetic users' dated sessions covering corrected facts, dates said, event order, days between, counting and unanswerable questions, written by the Belcore team, whose API is among the systems tested.
 - [BEAM](https://arxiv.org/abs/2510.27246) - Long-term memory benchmark: multi-turn conversations up to 10M tokens, 2,000 questions across ten memory abilities (ICLR 2026).
 - [LoCoMo](https://snap-research.github.io/locomo/) - Very long-term multi-session dialogue benchmark (~300 turns, up to 35 sessions), evaluated via QA, event summarization, and multimodal dialogue generation (ACL 2024).
