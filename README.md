@@ -44,6 +44,7 @@ Contributions welcome. Please keep entries factual and free of marketing languag
 
 ## Open-source frameworks and engines
 
+- [Agentic GraphRAG](https://github.com/ontogr/agentic-graphrag) - Apache-2.0-licensed open source framework that builds one graph connecting enterprise knowledge, conversation history, and decision traces, with ontology-driven extraction and a local-first MCP server; each decision links back to the passages and task events behind it and is flagged for review when a source document changes.
 - [Atris](https://github.com/atrislabs/atris) - MIT project-memory CLI for coding agents with a repository-local Markdown map, linked wiki and daily logs, plus local SQLite task state with a generated TODO.md view; optional hosted workspaces at atris.ai.
 - [augmem](https://github.com/augmentation-ai/augmem) - AGPL-3.0-or-later local memory engine in a single Rust binary with 3 MCP tools, opt-in per-page AEAD encryption at rest, atomic key rotation, OS keychain key storage, and a secret guard that refuses credential-shaped saves; separate hosted option at [augmentationai.com](https://augmentationai.com).
 - [birkin-mnemosyne](https://github.com/ashmoonori-afk/birkin-mnemosyne) - MIT local Markdown memory for agents with multilingual BM25 recall that handles Hangul and CJK, usage-based decay, and an optional MCP server; the core has no runtime dependencies.
